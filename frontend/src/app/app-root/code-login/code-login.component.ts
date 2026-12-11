@@ -22,7 +22,7 @@ import { BruteForceProtectionService } from '@app/brute-force-protection.service
     CustomtextPipe
   ],
   template: `
-    <div class="form" role="main" [class.full-width]="inputType === 'keypad-symbols-alt'">
+    <div class="form" [class.full-width]="inputType === 'keypad-symbols-alt'">
       @if (insecureContext()) {
         <tc-alert data-cy="login-insecure-context" level="error" [text]="insecureContextMessage"></tc-alert>
       }
@@ -47,6 +47,7 @@ import { BruteForceProtectionService } from '@app/brute-force-protection.service
   `,
   styleUrl: 'code-login.component.scss',
   host: {
+    'role': 'main',
     '[class.alt-styling]': 'inputType === "keypad-symbols-alt"'
   }
 })

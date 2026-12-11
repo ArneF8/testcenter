@@ -47,6 +47,9 @@ import { AssetService } from '@shared/services/asset.service';
     MatIcon,
     KeyValuePipe
   ],
+  host: {
+    'role': 'main'
+  },
   styleUrls: ['./starter.component.scss']
 })
 export class StarterComponent implements OnInit, AfterViewInit, OnDestroy {

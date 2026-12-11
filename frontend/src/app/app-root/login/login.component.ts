@@ -30,6 +30,9 @@ import {
 @Component({
   templateUrl: 'login.component.html',
   styleUrl: 'login.component.scss',
+  host: {
+    'role': 'main'
+  },
   imports: [
     ReactiveFormsModule,
     MatFormFieldModule,
